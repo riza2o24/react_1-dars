@@ -1,0 +1,15 @@
+/* Josefin Sans */
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+.josefin{
+    font-family: "Josefin Sans", sans-serif;
+} 
+
+.container{
+    width: 1440px;
+    margin: auto;
+    padding: 0 100px;
+}
+
+@import "tailwindcss";
